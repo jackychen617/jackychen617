@@ -1,4 +1,4 @@
-# Hi, I'm Jacky 👋
+# Hi there 👋
 
 **Learning by building.** I explore AI agents, retrieval, persistent memory, interactive learning tools, and creative coding.
 
